@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "stage": "interim",
+  "cid_placeholder": "{CID}",
+  "submission_layout": "All entries are relative to the submission folder and are expected to be files in the folder root.",
+  "sources": [
+    "02_CNN_Introduction.ipynb",
+    "03_Network_Training.ipynb"
+  ],
+  "notes": [
+    "Repeated references to the same filename count as one required artifact."
+  ],
+  "requirements": [
+    {"path": "{CID}_E2_T1_Small_Model_Architecture.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T1_Small_Model_Learning_Curve.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T1_Large_Model_Architecture.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T1_Large_Model_Learning_Curve.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T1_Implementation.txt", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T2_Model_Architecture.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T2_Learning_Curve.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T2_Age_Group_MAE.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T2_Collected_Test_Set_MAE.png", "type": "file", "source": "02"},
+    {"path": "{CID}_E2_T2_Architecture_and_Age_Group_Discussion.txt", "type": "file", "source": "02"},
+    {"path": "{CID}_E3_T1_Augmentation_Comparison.png", "type": "file", "source": "03"},
+    {"path": "{CID}_E3_T1_Regularization_Comparison.png", "type": "file", "source": "03"},
+    {"path": "{CID}_E3_T1_Zero_Initialization.png", "type": "file", "source": "03"},
+    {"path": "{CID}_E3_T1_Optimizer.png", "type": "file", "source": "03"}
+  ]
+}
