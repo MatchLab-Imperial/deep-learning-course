@@ -59,8 +59,8 @@ Sometimes the notebooks do not render correctly in GitHub. You can access direct
   * [VAE-GAN](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/07_VAE_GAN.ipynb)
 
 ### Week 8
-  * [RL Part 1: Planning and tabular control](08_RL_Part1.ipynb) ([Colab](https://colab.research.google.com/github/Shad0wSAMA/deep-learning-course/blob/master/08_RL_Part1.ipynb))
-  * [RL Part 2: DQN and actor–critic](08_RL_Part2.ipynb) ([Colab](https://colab.research.google.com/github/Shad0wSAMA/deep-learning-course/blob/master/08_RL_Part2.ipynb))
+  * [RL Part 1: Planning and tabular control](08_RL_Part1.ipynb) ([Colab](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/08_RL_Part1.ipynb))
+  * [RL Part 2: DQN and actor–critic](08_RL_Part2.ipynb) ([Colab](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/08_RL_Part2.ipynb))
 
 ### Week 9
   * [Diffusion](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/09_Diffusion_Model.ipynb)
