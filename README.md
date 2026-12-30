@@ -16,6 +16,11 @@ Colaboratory provides free GPU, so you can modify part of the tutorials and retr
 
 We will update the repository during the course with new tutorials.
 
+## Checking your submission
+
+From the repository root, run `python3 check_submission.py --stage interim --cid 12345678` to check `./submission/` for missing or empty files for exercises 02–03, replacing `12345678` with your CID.
+For the final submission (exercises 04–09), use the same command with `--stage final`.
+
 ## Links to the notebooks
 Sometimes the notebooks do not render correctly in GitHub. You can access directly the notebook in the Colab environment using the following links.
 ### Week 1
