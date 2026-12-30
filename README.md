@@ -16,6 +16,11 @@ Colaboratory provides free GPU, so you can modify part of the tutorials and retr
 
 We will update the repository during the course with new tutorials.
 
+## Checking your submission
+
+From the repository root, run `python3 check_submission.py --stage interim --cid 12345678` to check `./submission/` for missing or empty files for exercises 02–03, replacing `12345678` with your CID.
+For the final submission (exercises 04–09), use the same command with `--stage final`.
+
 ## Links to the notebooks
 Sometimes the notebooks do not render correctly in GitHub. You can access directly the notebook in the Colab environment using the following links.
 ### Week 1
@@ -59,7 +64,8 @@ Sometimes the notebooks do not render correctly in GitHub. You can access direct
   * [VAE-GAN](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/07_VAE_GAN.ipynb)
 
 ### Week 8
-  * [RL](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/08_RL.ipynb)
+  * [RL Part 1: Planning and tabular control](08_RL_Part1.ipynb) ([Colab](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/08_RL_Part1.ipynb))
+  * [RL Part 2: DQN and actor–critic](08_RL_Part2.ipynb) ([Colab](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/08_RL_Part2.ipynb))
 
 ### Week 9
   * [Diffusion](https://colab.research.google.com/github/MatchLab-Imperial/deep-learning-course/blob/master/09_Diffusion_Model.ipynb)
